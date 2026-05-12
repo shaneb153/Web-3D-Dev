@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About the Psyche Rush 3D web app - production process, design choices, and accessibility notes.">
+    <title>About - Psyche Rush</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="logo/logo.png" alt="Psyche Rush logo" class="logo-img">
+                    <span class="logo-stack">
+                        <span class="logo-text">Psyche Rush</span></span>
+                    <span class="logo-strap">Feel the energy</span>
+                    </span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Showcase</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="submission.html">Submission</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-fluid app-main">
+
+        <h1 class="page-title">About this Web App</h1>
+
+        <div class="row g-3">
+            <div class="col-lg-9">
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Running the Web App</h2>
+                    <p>To run this web application from a zipped folder through Visual Studio Code, the ‘Live Server’
+                        extension is needed to prevent being blocked due to file:// protocols. This will cause the
+                        models not to appear on the stage, and it will be stuck on a loading screen. Launch the site by
+                        right clicking the index.html file and then clicking the top option which (if installed) will be
+                        "Open with Live Server". </p>
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Designing the models</h2>
+                    <div class="panel-section">
+
+                        <div class="panel-image-container"><img src="logo/blenderCan.png"
+                                alt="View of the can in blender"></div>
+                        <div>
+                            <p><strong>The Can</strong> - The process of creating the can started with the lid. The
+                                starting shape for
+                                this was a
+                                circle with the vertices extended. An additional circle was then placed around this,
+                                using the
+                                Bridge Edge Loops function to connect the two. The original circle was removed and
+                                proportional
+                                edition was used to create shapes that resembled the pull tab. The Bridge Edge Loops
+                                function
+                                was used again to connect the modified shape while having it inset into the design to
+                                create
+                                depth and give it a more realistic look. A Subdivision Surface modifier was used to
+                                smooth the
+                                surface and make the inset shape look more natural and less sharp. </p>
+                            <p>The outside edge of the circle was extruded and scaled to create a circular gap around
+                                the can.
+                                This outside ring was then extruded downwards to create the main cylinder of the can.
+                            </p>
+                            <p>The bottom of the can was created by insetting on the Z axis to create a concave shape.
+                                An edge
+                                loop was used to chain the edges so that they looked tighter.</p>
+                            <p>A metallic material with a low roughness was chosen to emulate an
+                                aluminium can.
+                            </p>
+                        </div>
+                    </div>
+
+                    <br>
+                    <div class="panel-section panel-section-reverse">
+                        <div class="panel-image-container">
+                            <img src="logo/blenderWaterbottle.png" alt="View of the water bottle in blender">
+                        </div>
+                        <div>
+                            <p> <strong>The Water Bottle</strong> - This was far more technical than the other objects
+                                due to the
+                                different shapes
+                                and geometric outline needed. However, as before, it started with a mesh circle to
+                                create the
+                                lid. Some of the vertices were snapped to create a horizontal surface so the other parts
+                                would
+                                have room.</p>
+                            <p>The extrude function was used to create the looped hook, by using the area outside the
+                                snapped
+                                vertices and extruding it upwards. Loop cuts were then used to connect to the stems
+                                together to
+                                complete the looped hook. Since they were still pointing straight up, the connecting
+                                parts of
+                                the hook were tilted backwards so that the object looked more realistic. A similar
+                                process was
+                                used when creating the Can, by extruding the outside edges downwards to create the body
+                                of the
+                                bottle. Edge loops were used to create tighter edges around the cap of the bottle and on
+                                the
+                                base.</p>
+                        </div>
+
+                    </div>
+                    <br>
+                    <div class="panel-section">
+                        <div class="panel-image-container">
+                            <img src="logo/blenderLargeBottle.png" alt="View of the large water bottle in blender">
+                        </div>
+                        <p><strong>The Large Bottle</strong> – Once again, the cap was the starting point, creating a
+                            mesh circle and
+                            extruding this outwards and down to create the bottle shape. The edges were flattened to
+                            create a
+                            smooth shape, continuing downwards and curving the edges inwards towards the center. The
+                            bottle
+                            has a complex shape so much refinement was needed to make it look as realistic as possible.
+                            A
+                            metallic material was chosen to make it look shiny to aid with this. </p>
+
+                    </div>
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Use of AI</h2>
+                    <p>No generative AI was used throughout this project. All the models and the web application were
+                        created by me. The Psyche Rush logo was sourced from Canva.com</p>
+
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Functionality</h2>
+                    <div class="panel-section">
+                        <div>
+                            <p>Functionalities of this web application:
+                            <ul>
+                                <li>Rotating animation of each model</li>
+                                <li>Wireframe view</li>
+                                <li>Glinting effect</li>
+                                <li>Matte effect</li>
+                                <li>A can opening sound effect on the can</li>
+                                <li>Different camera views</li>
+
+                            </ul>
+                            These were achieved using JavaScript in the modelLoader, using a varity of imports and
+                            features. For
+                            the texture changes, the materials were altered to achieve the desired effect, as seen with
+                            the
+                            matte texture where the metallic value is reduced.</p>
+                            <p>The rotation animation was achieved by using a function of pi to turn the model in a
+                                circle, and
+                                then setting the rotation duration in milliseconds. The code below shows how the
+                                rotation
+                                animation was done.</p>
+                        </div>
+                        <div style="padding-left: 2rem;">
+                            <img src="logo/animationCode.png" alt="code showing the animation">
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Testing</h2>
+                    <p>The website was tested in-person, which allowed for real-time notes to be taken based on feedback
+                        and small, incremental changes to be made to the application. Task analysis was completed as
+                        well as UX testing. This resulted in data driven improvements and an iterative approach to
+                        development. </p>
+                    <P>The first iteration of this web application was drastically different to the finished product.
+                        The 3d models were accessed by a tab in the top corner, where the page tabs now sit. The testers
+                        reported that it was not intuitive to look here for the 3d models and that this is where a menu
+                        would be expected to be seen. They stated that having all the models on one page was easier to
+                        navigate and they could more comfortably see the interactive effect buttons across the models
+                        this way. The design was changed to reflect this feedback, so now all the models are accessed
+                        through a table on the same page where the selected visual effects, such as matte effect to
+                        Wireframe, stay active when switching between models. </P>
+                    <p>Other feedback was received about the stage colour being too dark to see the different models and
+                        their animations. This was updated to make the stage brighter.
+                    <p>Finally, the logo name and button were made to link back to the showcase page, as the testers
+                        said this would add usability. Many testers tried to do this to navigate back to the showcase
+                        tab and it did not work so this was added in. </p>
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Accessibility</h2>
+                    <p>To ensure maximum usability, accessibility was considered during all the design decisions for
+                        this web applications. </p>
+                    <p>Firstly, the choices of colour and contrast of the webpage were made with accessibility in mind.
+                        In the showcase tab, the background is white while the table which shows the visual effects is
+                        highlighted yellow. This makes the selection clear even if the user is in a bright environment
+                        as a low-contrast page is harder to see. In addition, light sensitivity was considered, where
+                        the different lighting options (spot and ambient) give the user more control.</p>
+                    <p>As mentioned by the tester feedback, having all the models on the page improves the usability of
+                        the page. This change also supports those who are physically impaired who may have difficulty
+                        switching between pages, as they would find it easier to see all the models if they are all on
+                        one page. </p>
+                        <p>A feature taken into account both through testing and accessibility was mobile phone usage where
+                            oringally there was no formatting support for mobile phones. But some people may not be able to    
+                            access to a PC so by adding this it allows more people to use this web application. 
+                        </p>
+                </div>
+
+
+
+                </ul>
+            </div>
+
+        </div>
+        </div>
+    </main>
+
+
+</body>
+
+</html>
