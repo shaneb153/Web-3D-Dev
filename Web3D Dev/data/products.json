@@ -1,0 +1,40 @@
+{
+    "products": {
+        "can": {
+            "id": "can",
+            "name": "Can",
+            "meta": "330ml Aluminium",
+            "description": "The standard 330ml Psyche Rush can. A slim aluminium body with a full-wrap matte label and the brand lightning bolt. Click and drag to inspect from any angle.",
+            "modelPath": "models/can.glb",
+            "scale": 0.13,
+            "cameraPosition": [0, 1.4, 3.8],
+            "cameraTarget": [0, 0.7, 0],
+            "audio": "audio/can_crack.mp3"
+        },
+        "waterbottle": {
+            "id": "waterbottle",
+            "name": "Bottle",
+            "meta": "500ml Sport Bottle",
+            "description": "A 500ml reusable sport bottle. Designed for the gym and the trail with a leak-proof sport cap and full Psyche Rush branding wrapped around the body.",
+            "modelPath": "models/waterbottle.glb",
+            "scale": 0.26,
+            "cameraPosition": [0, 1.7, 4.2],
+            "cameraTarget": [0, 0.85, 0],
+            "audio": "audio/can_crack.mp3"
+        },
+        "largebottle": {
+            "id": "largebottle",
+            "name": "Large Bottle",
+            "meta": "1.5L Sharing Bottle",
+            "description": "A 1.5 litre Psyche Rush bottle in a ribbed glass-style finish with a sculpted base. The largest format in the range, intended for sharing.",
+            "modelPath": "models/largebottle.glb",
+            "scale": 1.28,
+            "cameraPosition": [0, 2.0, 5],
+            "cameraTarget": [0, 1, 0],
+            "audio": "audio/can_crack.mp3"
+        }
+    },
+    "scene": {
+        "background": "#0d0d0d"
+    }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About the Psyche Rush 3D web app - production process, design choices, and accessibility notes.">
+    <title>About - Psyche Rush</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                 <a class="navbar-brand" href="index.html">
+                    <img src="logo/logo.png" alt="Psyche Rush logo" class="logo-img">
+                    <span class="logo-stack">
+                    <span class="logo-text">Psyche Rush</span></span>
+                    <span class="logo-strap">Feel the energy</span>
+                    </span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Showcase</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="submission.html">Submission</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-fluid app-main">
+
+        <h1 class="page-title">About this Web App</h1>
+
+        <div class="row g-3">
+            <div class="col-lg-9">
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Running the Web App</h2>
+                    <p>To run this web application from a zipped folder throguh VScode the Live Server extention is needed as otherwise it is blocked due to file:// protocols. This causes the models not to appear on the stage and it will be stuck on a loading screen. This is done by right clicking the idex.html file and then clicking the top option which (if installed) will be "Open with Live Server" </p>
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Designing the models</h2>
+                    <img src="logo/blenderCan.png" alt="View of the can in blender" width="150" height="150">
+                    <p>The Can -  The can was produced by making the lid first. This was done by using the tool within blender such as extruding and augmented the width of the shapes to create different shapes. This started off by creating a circle and extendeing the vertices out to create the starting shape. An additional circle was then placed around this and using the bridge edge loops function to the connect the two. The oringal circle was then removed and proportinal editing was used to create to create different shapes which fit the shape of a tab lid. Bridged edge loops were used again to connect the modifed shape while having it being instetted into the design to create depth and also make a more realistic look. A sub-division service modified was used for the same effect as it smoothed out the service making the inset look more natural and less gemometircal. Extruding and scale was used on the outside edge of the circle to add a circular divet around the can. This outside ring was then extruded downwards to create the main cylinder of the can. The bottom of the way was done by insetting and on the Z axis so it was concaved. Edge loops was lastly used to make the edges more tight. Lastly, the materials for the can were made to be matalic with a low roughness so that the can would emulate that of a metal one.</p>
+                    <br>
+                    <img src="logo/blenderWaterbottle.png" alt="View of the water bottle in bldner" width="150" height="150">
+                    <p> The Waterbottle - This was far more technical than the other ones due to the different shapes and geometircal outline it needed. However, it started with a mesh circle to create the lid.  Some of the vertex were snapped to create a horizontal surface so the other parts would have room. The extruding function was used again to create the looped hook the bottle has by using the area outside the snapped vertices and extruding it upwards. Loop cuts were then used to connect to the stems together to complete the lopped hook. Since they were still straight up, the connecting parts of the hook were tilted backwards so that the design was more realistic. The same porcess follows as before and then extruding the outside edges downwards to create the actual bottle. Edge loops were used to create tighter edges around the cap of the bottle and on the base. </p>
+                    <br
+                    <p> The Largebottle - The same process follows in the last ones by starting with the cap and extruding outwards and then down to creat the bottle shape. The edges were flannted and to create a smooth shape and make it seem more natural. This was continued donwwards curving the edges inwards towards the bottle and making the material metalic to give it a more shiny look.</p>
+
+                    
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Use of AI</h2>
+                    <p>No generative AI was used throughout this project. All the models were done by me aswell as the creating of the web application. The psyche rush logo came from Canva.com</p>
+
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Functionality</h2>
+                    <p>Functionalities of this web application
+                        <ul>
+                            <li>Rotating annimation of each model</li>
+                            <li>Wireframe view</li>
+                            <li>Glinting affect</li>
+                            <li>Matte affect</li>
+                            <li>A can opening sound affect on the can</li>
+                            <li>Different camera views</li>
+
+                        </ul>
+                    These were achieved using javascript in the modelLoader and done by using a varity of imports and featuers. For the texture chnages the materials were changed to achieve this effect as seen with the matte were the matalic value is reduced The roation annimation was done by using pi to make it go in a circle and then setting how long it should rotate for in miliseconds.The code below shows how the rotation annimation was done</p>
+                    <img src="logo/animationCode.png" alt="code showing the animation" width="200" height="250">
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Testing</h2>
+                    <p>The testing was done through in person tetsing which allowed me verbily ask the tester and take down notes about what they said. This allowe me< to use iterative testing as I could make small improvements based off what feedback was given which is data driven and ask for more feedback. Task analysis and UX testing was also done as it allowed me to see the functionality of the web page.</p>
+                     <p>first iteration of this web aplication was different where the different models were accessed by a tab in the top corner simliar to where the different pages like this about page or submission are. From the feedback peers said it was not intuitave as they had to look for the different models and having them all be presented on one page was much better as it was much more easy to see the different affects acorss all models. All the models being in the same place also made it feel far more usable as you didnt have to switch between pages. From this feedback the design was changed and all the models can now be accessed through a table on the same page where the affects stays when switching between models allowing the user to see the affects across all the models far more easily</p>
+                    <br>
+                    <p>Other feedback recieved was that the stage was too dark originally so the user could not really see the different models and how the animation affected it. This was updated and the stage was made brighter. Lastly, the logo name and button should link back to the showcase page as this is was said to be added usability and the testers oringally tired to go back to the main page this was and it did not work. This was also added so it would link back to the page.</p>
+                </div>
+
+                <div class="panel content-panel">
+                    <h2 class="panel-title">Accesibility</h2>
+                    <p>To take into account different accessability needs certain design choices were made.</p>
+                    <p>The first design choice is the colour and contrast of the web page where the backgorund is white and the table which shows the different fucntions is orange. This is done to allow people who may be in a bright evnivronment to more easily see the page as if it was dark it would become harder.</p>
+                    <p>Another choice taken into account is light sensitivity where the different options for lighting (spot and ambient) allow the user to have more control if they are sensitive to light then they can use the darker option</p>
+                    <p>Having all the models on the same page which alligns with the feedback recieved allows improves the accessability of the page. As people who may be physically impaired and have difficulty with swithcing between pages would find it more easy and usable if all the models are on the same page. </p>
+                </div>
+
+
+              
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    
+</body>
+</html>
